@@ -1,4 +1,4 @@
-# Dayform 4.0 — Tava treniņu telpa
+# Dayform 4.1 — Tava treniņu telpa
 
 Latviska, instalējama tīmekļa lietotne (PWA). Nav nepieciešams Node.js, npm, API atslēgas, maksas pakalpojumi vai datubāze. Programmas dati ir `data.js`, saskarne un taimeri — `app.js`, dizains — `style.css`.
 
@@ -20,11 +20,11 @@ Atver termināli repozitorija mapē un (ja Python ir instalēts) palaid `python 
 
 - Šodienas skats automātiski izvēlas ierīces vietējo nedēļas dienu. Kalendārā var izvēlēties citus datumus.
 - Sadaļā Plāns iestati sešu nedēļu cikla sākumu. Sākot treniņu, tiek saglabāts konkrētās dienas plāns. Adaptācijas un atjaunošanās nedēļās darba piegājieni tiek samazināti, tāpat kā izvēloties nogurumu. Pārējās progresijas izmaiņas veic apzināti redaktorā. Mazs piegājienu skaits tiek noapaļots līdz veselam skaitlim.
-- Katram vingrinājumam ir norādīts sākotnējais piegājienu/atkārtojumu vai noturēšanas diapazons, puses un atpūtas ilgums. Pirms piegājiena izvēlies faktisko mērķi. Ja plānā ir diapazons, taimeris pēc noklusējuma sākas ar mazāko vērtību. Abām pusēm vai virzieniem atpūta sākas tikai pēc pēdējās puses. Y–T–W ir trīs pozīcijas.
+- Katram vingrinājumam ir norādīts sākotnējais piegājienu/atkārtojumu vai noturēšanas diapazons, puses un atpūtas ilgums. Atver dienas treniņu, un katrai sērijai jau būs aizpildīts mērķis. Maini skaitli tieši rindā un spied ✓, kad sērija patiešām izpildīta; taimeris nav obligāts. Poga ▶ palaiž attiecīgās sērijas taimeri, un pabeidzot sēriju automātiski sākas atpūta, ja tā paredzēta. Poga + Sērija pievieno sēriju, − noņem pēdējo nepabeigto sēriju. Iestatījumos var mainīt arī atpūtas ilgumu. Ja plānā ir diapazons, taimeris pēc noklusējuma sākas ar mazāko vērtību. Abām pusēm vai virzieniem atpūta sākas tikai pēc pēdējās puses. Y–T–W ir trīs pozīcijas.
 - Temps: skaitliskiem tempiem automātiski pārslēdzas fāzes; X ir eksplozīvas kustības signāls, un pāreju apstiprina lietotāja, nevis fiksēts X ilgums. Vingrinājumiem bez skaitliska tempa atkārtojumu apstiprina manuāli. 3-2-3 aktīvās mobilitātes temps: ieņem pozīciju, noturi, atgriezies. Bird dog: 2 sekunžu noturēšana. Plankiem pieejams gan atpakaļskaitīšanas taimeris, gan hronometrs.
 - Trešdienas jogas secībā ir divi pilni apļi ar 60 s atpūtu starp tiem; starp pozām pēc vajadzības ir 10–15 s (taimeris pēc noklusējuma 10 s, var izlaist vai pagarināt). Karstā joga aizstāj, nevis papildina, parasto jogu. Sestdienas pliometrija nav obligāta un netiek automātiski atbloķēta. Svētdien var atzīmēt atjaunošanos arī bez vingrinājumiem.
 - Progress ietver piegājienus, atkārtojumus, ilgumu, planku noturēšanas rekordus, koplaiku, līdzsvara laikus, svaru (ja lietots), grūtību, enerģiju, patiku un piezīmes par mobilitāti/lokanību/spēku.
-- Vingrinājumu apraksti, muskuļi, aprīkojums un variantu ieteikumi papildina iesniegto treniņu plānu. Tie nav individuāla medicīniska konsultācija. Video saites ved uz ārēju demonstrāciju meklēšanu; konkrēti video nav pārbaudīti un nav iekļauti bezsaistes paketē.
+- Vingrinājumu apraksti, muskuļi, aprīkojums un variantu ieteikumi papildina iesniegto treniņu plānu. Tie nav individuāla medicīniska konsultācija. Pagaidu kategoriju ikonas ir vizuāli apzīmējumi, nevis individuālas kustības ilustrācijas. Video saites ved uz ārēju demonstrāciju meklēšanu; konkrēti video nav pārbaudīti un nav iekļauti bezsaistes paketē.
 - Iestatījumos: tumšais režīms, skaņa, atgādinājumi atvērtā lietotnē, datu un plāna eksports/imports. Taimeru skaņas, fona darbība un paziņojumi var atšķirties ierīcēs. Precīzai fāžu vadībai turi lietotni atvērtu un ekrānu aktīvu. Ja atver lietotni vēlāk, pārbaudi, vai reģistrētais piegājiens tiešām izpildīts.
 
 ## Ikonas

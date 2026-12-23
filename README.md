@@ -34,3 +34,8 @@ Atver termināli repozitorija mapē un (ja Python ir instalēts) palaid `python 
 ## Atjaunināšana
 
 Mainot failus nākotnē, maini `CACHE` versiju failā `sw.js`, lai pēc atjauninājuma ielādētos jaunie resursi. Nedzēs lietotnes vietnes datus, ja vēlies saglabāt vēsturi; pirms būtiskām izmaiņām eksportē datus.
+
+## 4.2 — Kustību shēmas
+- Visām 118 sākotnējām vingrinājumu definīcijām ir lokāli SVG zīmējumi; kustīgiem vingrinājumiem ir pārslēdzamas pozas un atskaņojama animācija, statiskiem — noturēšanas pozas ilustrācija. Vienādu kustību variācijām var būt kopīga ilustrācija. Shēmas nav precīzs 3D vai profesionāli pārbaudīts tehnikas video; animāciju ātrums nenosaka treniņa tempu. Ja nepieciešams, izmanto aprakstu un video meklēšanas saiti.
+- Vingrinājuma ilustrācija atveras, pieskaroties sīktēlam vai informācijas pogai. Pielāgotiem vingrinājumiem paliek kategorijas ikona.
+- `motion.js` ir iekļauts bezsaistes kešatmiņā. Esošā lokālā datu atslēga nav mainīta.
